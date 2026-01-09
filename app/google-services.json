@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "548231642048",
+    "firebase_url": "https://inventarioesp32-default-rtdb.firebaseio.com",
+    "project_id": "inventarioesp32",
+    "storage_bucket": "inventarioesp32.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:548231642048:android:63e136c497bfd1d7fa2625",
+        "android_client_info": {
+          "package_name": "com.inventario.esp32"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0tvMdQe11S_gpr8lW9DElQZ1IYAi9qTA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
